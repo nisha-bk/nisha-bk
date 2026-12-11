@@ -87,7 +87,119 @@ A project in my GitHub portfolio.
 [View Repository](https://github.com/nisha-bk/AirbubStay)
 
 ## 🎯 Currently Focused On
+# NISHA BABU
+### iOS Software Developer | Swift · SwiftUI · UIKit · Objective-C
 
+**Designing and developing robust, scalable, and user-centric iOS applications.**
+
+## Professional Summary
+
+iOS Developer with 2+ years of professional experience in native iOS application development, specializing in Swift, SwiftUI, UIKit, and Objective-C. Experienced in developing and maintaining production fintech applications, integrating RESTful APIs, implementing application features, and managing persistent data.
+
+Skilled in MVC and MVVM architecture, API integration, database management, debugging, and application performance optimization. Familiar with the complete iOS development lifecycle, including feature implementation, testing, issue resolution, and release support.
+
+Committed to engineering high-quality mobile solutions through clean code, continuous improvement, and effective cross-functional collaboration.
+
+---
+
+## Professional Profile
+
+- **Mobile Application Development:** Native iOS development using Swift, SwiftUI, and UIKit.
+- **Application Integration:** RESTful API integration, JSON parsing, authentication, and networking.
+- **Financial Technology:** Experience working on fintech applications and payment-related workflows.
+- **Application Architecture:** MVC, MVVM, reusable components, and maintainable code structures.
+- **Data Management:** Core Data, Realm, SQLite, and GRDB.
+- **Quality Engineering:** Debugging, crash analysis, XCTest, and application stability improvements.
+- **Development Lifecycle:** Xcode, Git, Postman, Firebase, TestFlight, and release coordination.
+- **Collaboration:** Working with backend engineering and QA teams to deliver application functionality.
+
+## Technical Expertise
+
+| Domain | Skills & Technologies |
+|---|---|
+| Programming Languages | Swift, Objective-C, Python |
+| iOS Frameworks | SwiftUI, UIKit, Cocoa Touch |
+| UI Development | Auto Layout, Responsive UI |
+| Architecture | MVC, MVVM, Protocols & Delegates |
+| Networking | REST APIs, URLSession, Codable, JSON |
+| Databases | Core Data, Realm, SQLite, GRDB |
+| Tools | Xcode, Git, GitHub, Firebase, Postman |
+| Testing | XCTest, Unit Testing, Crash Analysis |
+| Deployment | TestFlight, App Store Release Support |
+
+## Project Portfolio
+
+A selection of projects demonstrating my iOS development experience and technical interests.
+
+### MeatShop
+[GitHub Repository](https://github.com/nisha-bk/MeatShop)
+
+### FarmLog
+Farm management application focused on crop growth and field activity tracking.
+
+**Technology Stack:** Swift, SwiftUI, MVVM
+
+[GitHub Repository](https://github.com/nisha-bk/FarmLog)
+
+### DreamScape
+Dream journaling application with offline persistence and dark mode support.
+
+**Technology Stack:** Swift, SwiftUI, Realm
+
+[GitHub Repository](https://github.com/nisha-bk/DreamScape)
+
+### QueryPulse
+Survey application focused on data management and synchronization.
+
+**Technology Stack:** Swift, SQLite, GRDB, REST APIs
+
+[GitHub Repository](https://github.com/nisha-bk/QueryPulse)
+
+### MorseTrans
+Morse code conversion and learning application with sound playback and quiz functionality.
+
+**Technology Stack:** Swift, UIKit
+
+[GitHub Repository](https://github.com/nisha-bk/MorseTrans)
+
+### AirbubStay
+[GitHub Repository](https://github.com/nisha-bk/AirbubStay)
+
+## Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=swift,apple,python,git,github,firebase,sqlite,vscode" />
+</p>
+
+**Core Focus:** Native iOS Engineering · Application Architecture · API Integration · Data Persistence · Application Reliability
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=nisha-bk&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nisha-bk&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+## Professional Development
+
+Continuously strengthening expertise in:
+
+- Advanced Swift and modern SwiftUI development.
+- Scalable iOS architecture and design principles.
+- Automated testing and software quality.
+- Application security and performance optimization.
+- Modern iOS engineering practices.
+
+## Contact & Professional Network
+
+- **GitHub:** [github.com/nisha-bk](https://github.com/nisha-bk)
+- **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/nisha-b-773513290/)
+
+---
+
+<p align="center">
+  <i>Engineering reliable mobile experiences through thoughtful design and quality code.</i>
+</p>
 - Strengthening advanced Swift concepts.
 - Building modern interfaces with SwiftUI.
 - Improving iOS application architecture.
