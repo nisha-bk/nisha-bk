@@ -173,13 +173,6 @@ Morse code conversion and learning application with sound playback and quiz func
 
 **Core Focus:** Native iOS Engineering · Application Architecture · API Integration · Data Persistence · Application Reliability
 
-## GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nisha-bk&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nisha-bk&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
 ## Professional Development
 
 Continuously strengthening expertise in:
@@ -195,25 +188,6 @@ Continuously strengthening expertise in:
 - **GitHub:** [github.com/nisha-bk](https://github.com/nisha-bk)
 - **LinkedIn:** [Professional Profile](https://www.linkedin.com/in/nisha-b-773513290/)
 
----
-
 <p align="center">
   <i>Engineering reliable mobile experiences through thoughtful design and quality code.</i>
 </p>
-- Strengthening advanced Swift concepts.
-- Building modern interfaces with SwiftUI.
-- Improving iOS application architecture.
-- Writing effective unit tests.
-- Learning more about application security and performance.
-- Building better, production-ready mobile applications.
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, learning from the community, and exploring opportunities to build meaningful iOS applications.
-
-- **GitHub:** [github.com/nisha-bk](https://github.com/nisha-bk)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/nisha-b-773513290/)
-
----
-
-*“Keep learning, keep building, and keep improving.”* 🚀
